@@ -1,10 +1,12 @@
 # WMC Barcelona
 
-Unsere erste Website für WMC: ein Reiseführer für Barcelona mit Informationen zu Sehenswürdigkeiten, Kultur und Tipps. Erstellt mit HTML, CSS und JavaScript.
+Our first website for WMC: a travel guide to Barcelona featuring information about tourist attractions, culture and useful tips.
+
+Created using HTML, CSS and JavaScript.
 
 ## Team
 - Alex
 - Peter
 
 ## Files
-- [Projektbeschreibung](projektbeschreibung.md)
+- [Project Description](projectdescription.md)
